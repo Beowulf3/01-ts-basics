@@ -6,6 +6,4 @@ function getMessage(): Promise<string> {
   });
 }
 
-console.log('------------Типізація Promise------------');
-
 getMessage().then(result => console.log(result));

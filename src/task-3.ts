@@ -12,7 +12,6 @@ const products: Product[] = [
   { id: 2, title: "Laptop" },
 ];
 
-console.log('------------Типізація масивів------------');
 console.log(`Usernames: ${JSON.stringify(usernames)}`);
 console.log(`Ratings: ${JSON.stringify(ratings)}`);
 console.log(`Products: ${JSON.stringify(products)}`);

@@ -10,5 +10,4 @@ const product: Product = {
   description: "Compact and fast",
 };
 
-console.log('------------Інтерфейси------------');
 console.log(`Product: ${JSON.stringify(product)}`);

@@ -1,6 +1,6 @@
-type status = "loading" | "success" | "error";
+type Status = "loading" | "success" | "error";
 
-function logStatus(status: status): void {
+function logStatus(status: Status): void {
   if (status === "loading") {
     console.log("Loading...");
   } else if (status === "success") {
@@ -10,5 +10,4 @@ function logStatus(status: status): void {
   }
 }
 
-console.log('------------Union Type------------');
 logStatus("loading");
